@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — The Drowsy Lantern Carousel</title>
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" aria-label="Lullock: drag the lantern carousel to turn it, release a lantern in the moonbeam to rest it, then breathe"></canvas>
+  <div id="title">Lullock &mdash; The Drowsy Lantern Carousel</div>
+  <div id="sub">Turn the carousel &middot; rest each lantern &middot; the garden dims, the music quiets, then breathe</div>
+  <div id="hint">8 lanterns glowing &mdash; drag to turn</div>
+  <div id="breath" hidden></div>
+  <div id="breathCount" hidden></div>
+  <div id="sleepwell" hidden>Sleep well.</div>
+  <button id="again" hidden type="button">Rest again</button>
+  <p id="status" role="status" aria-live="polite"></p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
